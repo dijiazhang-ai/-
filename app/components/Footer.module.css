@@ -1,0 +1,83 @@
+.footer {
+  background-color: var(--background);
+  border-top: 1px solid var(--border);
+  padding: 6rem 5% 2rem 5%;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 4rem;
+  margin-bottom: 5rem;
+}
+
+.brand {
+  flex: 2;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.25rem;
+}
+
+.brand p {
+  opacity: 0.7;
+  line-height: 1.6;
+  font-size: 0.95rem;
+  max-width: 320px;
+}
+
+.links {
+  display: flex;
+  gap: 5rem;
+  flex: 3;
+  justify-content: flex-end;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.column h4 {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+.column a {
+  opacity: 0.6;
+  font-size: 0.95rem;
+  transition: opacity 0.2s ease;
+}
+
+.column a:hover {
+  opacity: 1;
+}
+
+.bottom {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  opacity: 0.5;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+  
+  .links {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 3rem;
+  }
+}
